@@ -1,23 +1,44 @@
 {
   "schema": 1,
   "app": "VideoTranslator",
-  "version": "1.0.22",
-  "published": "2026-12-17 21:51",
-  "notes": "核心模块编译成 pyd；授权改为多点自检（文件+注册表双份）；检查更新改并行",
+  "version": "1.0.25",
+  "published": "2026-12-18 00:19",
+  "notes": "修复运行依赖下载一直卡在 2% 的问题：FFmpeg 改走 npmmirror CDN 直连，并补上多镜像自动切换；PyTorch 轮子改从阿里云/腾讯云镜像取；新增断流和低速自动换源；进度条现在显示实时速度",
   "patch": {
-    "url": "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.22.zip",
+    "url": "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.25.zip",
     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.22.zip"
+      "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.25.zip"
     ],
-    "size": 22,
-    "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+    "size": 18033453,
+    "sha256": "ef306d4fc48b2824904aace1434d3ac8826a9ec7ceb337c2f16a707706de2cc9"
   },
   "full": {
     "url": "",
-    "size": 811040440
+    "size": 612007903
   },
   "removed": [],
-  "tree": "e9ab2fa4e5770609",
-  "files": [],
-  "sig": "bpnC2TC18ulsPMq+nDtb/i4g+q674aS1xh1RoeEJ8d2Wrb4mRjLLWr1HeGaINYPkAn13tZ4k26ecZya6sM/eAA=="
+  "tree": "3d90adda697f29fc",
+  "files": [
+    {
+      "path": "VideoTranslator.exe",
+      "size": 18344044,
+      "sha256": "ab5920e44fbb0c6e985224dc60a31665bdb78df752c89bfee9709271812c7e85"
+    },
+    {
+      "path": "_internal/app/core/guard.cp310-win_amd64.pyd",
+      "size": 113664,
+      "sha256": "3ded621cf9637a126529fe8d5b50bdcb9ec8f309f628b991cbf99557abcb9f43"
+    },
+    {
+      "path": "_internal/app/core/license.cp310-win_amd64.pyd",
+      "size": 151040,
+      "sha256": "70809474185db0e4b7ba390a1a3433218c4a4ef5b4016f955b10238ea6925cb4"
+    },
+    {
+      "path": "_internal/app/core/updater.cp310-win_amd64.pyd",
+      "size": 175104,
+      "sha256": "f5822043b6cbc86e0c864884a96ffc12cb3e5ae75eba2547a077c34fa60a63ca"
+    }
+  ],
+  "sig": "Jy3bRU/OHNhUkGlLiq3tthmkaDtLISLLX3rg6eNDpkZHsMZ46uf2U7g61UbSOYr/z94x3IV3vZrXDOle7fwCBg=="
 }
