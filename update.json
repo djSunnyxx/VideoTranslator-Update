@@ -2,7 +2,7 @@
   "schema": 1,
   "app": "VideoTranslator",
   "version": "1.0.21",
-  "published": "2026-12-17 21:10",
+  "published": "2026-12-17 21:17",
   "notes": "更新入口移到主界面右上角，去掉设置页的更新分组",
   "patch": {
     "url": "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.21.zip",
@@ -14,10 +14,10 @@
   },
   "full": {
     "url": "",
-    "size": 807213123
+    "size": 807213384
   },
   "removed": [],
-  "tree": "4a583b89e24523a2",
+  "tree": "f5f9db48810bed63",
   "files": [],
-  "sig": "4TFwNp5YMKwfyMxC/MT9UgYpaCCzmf5AI8mY36T1KzIL+P7gK59smbyUGFLLHy1bC0kNJ32KB1ADL4wVyQPKBQ=="
+  "sig": "t5Llucv3YZpOG/3R0pglwVB6px03VL5Wz19n7uevTVXLwucN6BM+SjKan/UfAn7KXzyRGOzyjZw9gtrnE86RAg=="
 }
