@@ -1,49 +1,49 @@
 {
  "schema": 1,
  "app": "VideoTranslator",
- "version": "1.0.26",
- "published": "2026-12-18 01:05",
- "notes": "更新器改为并发测速挑最快镜像 + 边下边显示百分比和 MB/s；清单增加 gh-proxy 备用地址；修掉点「下载并更新」后长时间停在「准备下载…」看起来卡死的问题",
+ "version": "1.0.27",
+ "published": "2026-12-18 01:29",
+ "notes": "修复重大缺陷：1.0.24~1.0.26 的「下载并更新」在落地时被系统静默拒绝（隐藏窗口参数冲突），表现为下载校验都成功但版本号不变。此版起自动覆盖真正生效，并写 temp\\update.log 记录每一步；等待改为只等本进程退出",
  "patch": {
-  "url": "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.26.zip",
+  "url": "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.27.zip",
   "mirrors": [
-   "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.26.zip",
-   "https://gh-proxy.com/https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.26.zip"
+   "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.27.zip",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.27.zip"
   ],
-  "size": 18341044,
-  "sha256": "6a7d7d4c54e0ab1b808e5e86e160afb5379c01ea6c87aa8b956aed99c7bcec4d"
+  "size": 18345139,
+  "sha256": "6fd4ffe3b562e3c36893a5fdbbfb24470f950519e40f971dea5dbc2f1642f66a"
  },
  "full": {
   "url": "",
-  "size": 612108466
+  "size": 612119719
  },
  "removed": [],
- "tree": "88fdfdf615c5c3c3",
+ "tree": "0232b0f401166590",
  "files": [
   {
    "path": "VideoTranslator.exe",
-   "size": 18344061,
-   "sha256": "59453dea96ac91dcbba033f42a428e8d92c80cc46ec278c8a735bf21b008d176"
+   "size": 18344050,
+   "sha256": "783636e1530351fc33b124f2ddcbb07f57c666b2af31bf8600ba0a9f1de7d25b"
   },
   {
    "path": "_internal/app/core/guard.cp310-win_amd64.pyd",
    "size": 113664,
-   "sha256": "91f466a8c9f3d1f6b585df21007525b1d55b00a92c9b2acccad19d3a563f0839"
+   "sha256": "241e37b8a1c5533e342cb67f51996969103b43d7a943e745e690a34db5d585c5"
   },
   {
    "path": "_internal/app/core/license.cp310-win_amd64.pyd",
    "size": 151040,
-   "sha256": "618ce60ccdfdf78078efd5a3c33d8b90d089c08881e80992717dff5c7fafd5c9"
+   "sha256": "2d92a53704d397a178c0d7916ce40c628a14279f09dc41caa51459b26215e267"
   },
   {
    "path": "_internal/app/core/updater.cp310-win_amd64.pyd",
-   "size": 220672,
-   "sha256": "cf79c7ecebc07b8f75c31c701868dc48e23fd7dd3dfb7fe2d3469f7f91dc15c4"
+   "size": 231936,
+   "sha256": "84163b150a72eb6693819c49644236ee2c7c19c6a511128dec782af84d8edac2"
   },
   {
    "path": "_internal/base_library.zip",
    "size": 880569,
-   "sha256": "98df5e3d7185a0fdb0e1a7b64ed67ddd5e91f8911ae40f344803659edd168095"
+   "sha256": "22d527f2d62520c0adc251cd53292c0d9ea09a34005fa9d45996106a8b57b0e8"
   },
   {
    "path": "_internal/click-8.5.1.dist-info/RECORD",
@@ -91,5 +91,5 @@
    "sha256": "020d0df15dcb16b827cdb6b063ed49e52b3d8ff63b8341bedaf6beb1fd5f2986"
   }
  ],
- "sig": "v4Sgo8+VnnLqAQ56uhilgOMjto2Gm2GW95ldbt8sGMX1fbQxXoBVqaepgwlaW+F+RiA+XfLJKKm6+Qv/7CoEBA=="
+ "sig": "EDzsukeILObo24Pc9Z0xp7/iLneeUUiq+DGQB1a8d1d+Pq5cKfbmOMblk/B6+hzZybUMjN3gI3xlq+ug91k3BQ=="
 }
