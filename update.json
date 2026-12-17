@@ -1,45 +1,95 @@
 {
  "schema": 1,
  "app": "VideoTranslator",
- "version": "1.0.25",
- "published": "2026-12-18 00:19",
- "notes": "修复运行依赖下载一直卡在 2% 的问题：FFmpeg 改走 npmmirror CDN 直连，并补上多镜像自动切换；PyTorch 轮子改从阿里云/腾讯云镜像取；新增断流和低速自动换源；进度条现在显示实时速度",
+ "version": "1.0.26",
+ "published": "2026-12-18 01:05",
+ "notes": "更新器改为并发测速挑最快镜像 + 边下边显示百分比和 MB/s；清单增加 gh-proxy 备用地址；修掉点「下载并更新」后长时间停在「准备下载…」看起来卡死的问题",
  "patch": {
-  "url": "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.25.zip",
+  "url": "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.26.zip",
   "mirrors": [
-   "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.25.zip",
-   "https://gh-proxy.com/https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.25.zip"
+   "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.26.zip",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.26.zip"
   ],
-  "size": 18033453,
-  "sha256": "ef306d4fc48b2824904aace1434d3ac8826a9ec7ceb337c2f16a707706de2cc9"
+  "size": 18341044,
+  "sha256": "6a7d7d4c54e0ab1b808e5e86e160afb5379c01ea6c87aa8b956aed99c7bcec4d"
  },
  "full": {
   "url": "",
-  "size": 612007903
+  "size": 612108466
  },
  "removed": [],
- "tree": "3d90adda697f29fc",
+ "tree": "88fdfdf615c5c3c3",
  "files": [
   {
    "path": "VideoTranslator.exe",
-   "size": 18344044,
-   "sha256": "ab5920e44fbb0c6e985224dc60a31665bdb78df752c89bfee9709271812c7e85"
+   "size": 18344061,
+   "sha256": "59453dea96ac91dcbba033f42a428e8d92c80cc46ec278c8a735bf21b008d176"
   },
   {
    "path": "_internal/app/core/guard.cp310-win_amd64.pyd",
    "size": 113664,
-   "sha256": "3ded621cf9637a126529fe8d5b50bdcb9ec8f309f628b991cbf99557abcb9f43"
+   "sha256": "91f466a8c9f3d1f6b585df21007525b1d55b00a92c9b2acccad19d3a563f0839"
   },
   {
    "path": "_internal/app/core/license.cp310-win_amd64.pyd",
    "size": 151040,
-   "sha256": "70809474185db0e4b7ba390a1a3433218c4a4ef5b4016f955b10238ea6925cb4"
+   "sha256": "618ce60ccdfdf78078efd5a3c33d8b90d089c08881e80992717dff5c7fafd5c9"
   },
   {
    "path": "_internal/app/core/updater.cp310-win_amd64.pyd",
-   "size": 175104,
-   "sha256": "f5822043b6cbc86e0c864884a96ffc12cb3e5ae75eba2547a077c34fa60a63ca"
+   "size": 220672,
+   "sha256": "cf79c7ecebc07b8f75c31c701868dc48e23fd7dd3dfb7fe2d3469f7f91dc15c4"
+  },
+  {
+   "path": "_internal/base_library.zip",
+   "size": 880569,
+   "sha256": "98df5e3d7185a0fdb0e1a7b64ed67ddd5e91f8911ae40f344803659edd168095"
+  },
+  {
+   "path": "_internal/click-8.5.1.dist-info/RECORD",
+   "size": 4829,
+   "sha256": "cbf7b339cdbc3ca7e2b503c756cd77c95a8b201e5db12757f5f202315638d5b6"
+  },
+  {
+   "path": "_internal/cryptography-51.0.1.dist-info/RECORD",
+   "size": 28592,
+   "sha256": "6e7f961bdf6a569ce4ee26b52393ae37bd1c65f4b870568ebd44ebf5ea490bd5"
+  },
+  {
+   "path": "_internal/httpcore2-2.14.0.dist-info/RECORD",
+   "size": 9021,
+   "sha256": "005b76e6b44aac5afd20c106d032c746a9cb4639b29f53ce8e371674efdbc3d3"
+  },
+  {
+   "path": "_internal/httpx2-2.14.0.dist-info/RECORD",
+   "size": 8594,
+   "sha256": "e1b7f4dcc76bcc103c686d60e78a0488fa846c4b0c85a00750ba417f04fc41b3"
+  },
+  {
+   "path": "_internal/markupsafe-3.0.4.dist-info/RECORD",
+   "size": 1374,
+   "sha256": "7038c3b2720fa7f835284cdafbdcf95d86a347a6a5bf02f98dff9f0e0d6fcf6e"
+  },
+  {
+   "path": "_internal/opentelemetry_api-1.46.1.dist-info/RECORD",
+   "size": 11351,
+   "sha256": "8761ab62aaeef182c895a8a060e9080cf95a54c27902617b6c1d91a965d053a7"
+  },
+  {
+   "path": "_internal/pydantic-2.14.4.dist-info/RECORD",
+   "size": 29902,
+   "sha256": "45c80b76706a8f740f8c5e9c9eb8a800b456b170d8c638fa720a11b5cd8ab813"
+  },
+  {
+   "path": "_internal/pyreadline3-3.5.6.dist-info/RECORD",
+   "size": 14034,
+   "sha256": "662b34aebed5f0d557b6cad586a6b6fc33df130090f4492e344d4a6a7e101216"
+  },
+  {
+   "path": "_internal/tqdm-4.70.1.dist-info/RECORD",
+   "size": 8736,
+   "sha256": "020d0df15dcb16b827cdb6b063ed49e52b3d8ff63b8341bedaf6beb1fd5f2986"
   }
  ],
- "sig": "7GR5gPUKNCabnFrrbXeOtqa7Xfk25Z664s4a6Vt0Q/hmzZJzkSsToCJHL528NMPEvf69vgykQWt0JXQV8K5aDA=="
+ "sig": "v4Sgo8+VnnLqAQ56uhilgOMjto2Gm2GW95ldbt8sGMX1fbQxXoBVqaepgwlaW+F+RiA+XfLJKKm6+Qv/7CoEBA=="
 }
