@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "app": "VideoTranslator",
-  "version": "1.0.20",
-  "published": "2026-12-17 20:48",
-  "notes": "",
+  "version": "1.0.21",
+  "published": "2026-12-17 21:10",
+  "notes": "更新入口移到主界面右上角，去掉设置页的更新分组",
   "patch": {
-    "url": "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.20.zip",
+    "url": "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.21.zip",
     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.20.zip"
+      "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.21.zip"
     ],
     "size": 22,
     "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
   },
   "full": {
     "url": "",
-    "size": 807211225
+    "size": 807213123
   },
   "removed": [],
-  "tree": "e94e63dcfdceee99",
+  "tree": "4a583b89e24523a2",
   "files": [],
-  "sig": "NmHKcDQjhDkigoIMSPjMEiqIEttok4l2czQPA+2Lt6IvvwQnyA5KHx/7DDKXj3u6jl3WO9/wY8ppETH5LJH7Aw=="
+  "sig": "4TFwNp5YMKwfyMxC/MT9UgYpaCCzmf5AI8mY36T1KzIL+P7gK59smbyUGFLLHy1bC0kNJ32KB1ADL4wVyQPKBQ=="
 }
