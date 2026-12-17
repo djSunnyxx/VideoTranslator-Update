@@ -3,7 +3,7 @@
   "app": "VideoTranslator",
   "version": "1.0.20",
   "published": "2026-12-17 20:48",
-  "notes": "初始通道：v1.0.20，暂无可用的补丁。",
+  "notes": "",
   "patch": {
     "url": "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.20.zip",
     "mirrors": [
