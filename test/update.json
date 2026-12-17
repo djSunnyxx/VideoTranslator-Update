@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "app": "VideoTranslator",
+  "version": "9.9.9",
+  "published": "2026-12-17 20:48",
+  "notes": "",
+  "patch": {
+    "url": "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/test/patch_9.9.9.txt",
+    "mirrors": [],
+    "size": 268,
+    "sha256": "4aada6e406ce48448268a28ea885500e91b3b84c1621d3c547c776f903c65873"
+  },
+  "full": {
+    "url": "",
+    "size": 41
+  },
+  "removed": [],
+  "tree": "0cec223770024e41",
+  "files": [
+    {
+      "path": "VideoTranslator.exe",
+      "size": 26,
+      "sha256": "ea76fa9f1e4f59c9efe27ab43ab5a2a2da58884fd715230df9d1858217e1e89c"
+    },
+    {
+      "path": "added.dll",
+      "size": 8,
+      "sha256": "081306acde1741498f661e3260bead34f9183d4133a84937fda30f047e8b5cf6d"
+    }
+  ],
+  "sig": "ypzWpvD4eUJjRg0B6LP74oiY0zAUbkZVWS5K+JMS0w+IfvPISWCa8w9GyoEg6otvp/hmiDQIt0V34sHcZxzbAA=="
+}
