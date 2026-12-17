@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "app": "VideoTranslator",
+  "version": "1.0.20",
+  "published": "2026-12-17 20:48",
+  "notes": "初始通道：v1.0.20，暂无可用的补丁。",
+  "patch": {
+    "url": "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.20.zip",
+    "mirrors": [
+      "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.20.zip"
+    ],
+    "size": 22,
+    "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+  },
+  "full": {
+    "url": "",
+    "size": 807211225
+  },
+  "removed": [],
+  "tree": "e94e63dcfdceee99",
+  "files": [],
+  "sig": "NmHKcDQjhDkigoIMSPjMEiqIEttok4l2czQPA+2Lt6IvvwQnyA5KHx/7DDKXj3u6jl3WO9/wY8ppETH5LJH7Aw=="
+}
