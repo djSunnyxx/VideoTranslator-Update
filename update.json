@@ -1,49 +1,49 @@
 {
  "schema": 1,
  "app": "VideoTranslator",
- "version": "1.0.28",
- "published": "2026-12-18 01:53",
- "notes": "设置页「运行依赖」去掉括号说明，只显示 FFmpeg / PyTorch",
+ "version": "1.0.29",
+ "published": "2026-12-18 02:59",
+ "notes": "修复：翻译接口配置错（地址/模型不对）时仍会烧出原文语言字幕的问题——现在翻译一条不成功会明确报错、并自动纠正误填的 OpenAI 地址；手机端同链路一并生效。",
  "patch": {
-  "url": "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.28.zip",
+  "url": "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.29.zip",
   "mirrors": [
-   "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.28.zip",
-   "https://gh-proxy.com/https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.28.zip"
+   "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.29.zip",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.29.zip"
   ],
-  "size": 18345645,
-  "sha256": "0699f668553ce540decfa9a8a5854acb34dcda9ce6d369ccdc249339a9dc3cac"
+  "size": 18346990,
+  "sha256": "2203785dc2291ada9a240d2fa1ca3cf3d96dcc613828adf35da53abbfc5e7861"
  },
  "full": {
   "url": "",
-  "size": 612119675
+  "size": 612120529
  },
  "removed": [],
- "tree": "95dd0e0d1aba6a36",
+ "tree": "e89b3e4643362f7d",
  "files": [
   {
    "path": "VideoTranslator.exe",
-   "size": 18344006,
-   "sha256": "62640c750b05de162ee59a31b90964c5064d90cd72cd001235e162b33da52434"
+   "size": 18344860,
+   "sha256": "a6d6490a208a44975aede04815588647b01bfe2a6c9590ceb00e3d01a586eaad"
   },
   {
    "path": "_internal/app/core/guard.cp310-win_amd64.pyd",
    "size": 113664,
-   "sha256": "60943e7a9275959a6109d8e09789db7e901ebb95c8a8bd583cc1950c559990e9"
+   "sha256": "7dba436c37345587204d9a14e2d881e29e3aaabf5b6fab4eaf28b6820bc2b749"
   },
   {
    "path": "_internal/app/core/license.cp310-win_amd64.pyd",
    "size": 151040,
-   "sha256": "b1ecc9dcb9f739224c6bad68f6b4caeaf31d1acf98b0e98943d55a4d035d13a9"
+   "sha256": "bf9cdd76241c6463e4a657451519612c8326bae943e383222865545966306f83"
   },
   {
    "path": "_internal/app/core/updater.cp310-win_amd64.pyd",
    "size": 231936,
-   "sha256": "cc1e3593cca9c9d0ca3ff524199fa10cc47e96fcb0bc75cd9155213eba640a4a"
+   "sha256": "e5ab1052a33b106ae3076c8bcf6fe2f9ad327b22f060bd3c136f46a048309289"
   },
   {
    "path": "_internal/base_library.zip",
    "size": 880569,
-   "sha256": "437e8e2c8a448fa31f6e068fe1980511c15896ebd773acccdef4060ad48df334"
+   "sha256": "516a7b2c868cb0a0a5bf8c2a43b5c633bf7097c4b64d2dfd034dc222c5dee160"
   },
   {
    "path": "_internal/click-8.5.1.dist-info/RECORD",
@@ -91,5 +91,5 @@
    "sha256": "020d0df15dcb16b827cdb6b063ed49e52b3d8ff63b8341bedaf6beb1fd5f2986"
   }
  ],
- "sig": "yLoyVUrG8589FjPTlXHLOd2a1FMIzhWqYjb4VhDOVp0AEdCKGMO5vTbcoUkfFDKfoekuEIMjCDAuo8mSkb1UAw=="
+ "sig": "//p24uigUzYZQwg2B775cd1F965VtqfWoszt07z21J167vTeKfZ4bsZ+zGR7tpv8g+P2+ImcWM8+53bD3jJ1Ag=="
 }
