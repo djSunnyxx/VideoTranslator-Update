@@ -1,95 +1,55 @@
 {
  "schema": 1,
  "app": "VideoTranslator",
- "version": "1.0.29",
- "published": "2026-12-18 02:59",
- "notes": "修复：翻译接口配置错（地址/模型不对）时仍会烧出原文语言字幕的问题——现在翻译一条不成功会明确报错、并自动纠正误填的 OpenAI 地址；手机端同链路一并生效。",
+ "version": "1.0.30",
+ "published": "2026-12-22 01:11",
+ "notes": "新增：手机端/桌面端「手动烧字幕」（视频已有字幕时不用再识别翻译，直接挑视频+挑SRT烧成片）；新增「字幕烧录样式」可自定义字号、字色、描边色（默认16号白字黑边，与原来一致）；修复：手机端磁力链接提交任务直接失败的问题（改用 aria2 下载引擎，且磁力下载阶段也能点停止）。",
  "patch": {
-  "url": "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.29.zip",
+  "url": "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.30.zip",
   "mirrors": [
-   "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.29.zip",
-   "https://gh-proxy.com/https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.29.zip"
+   "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.30.zip",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.30.zip"
   ],
-  "size": 18346990,
-  "sha256": "2203785dc2291ada9a240d2fa1ca3cf3d96dcc613828adf35da53abbfc5e7861"
+  "size": 18345474,
+  "sha256": "9d9bb54b345c53ca58af59b9c8da2c4345a10b29d3451318297fc127979e6649"
  },
  "full": {
   "url": "",
-  "size": 612120529
+  "size": 612144134
  },
  "removed": [],
- "tree": "e89b3e4643362f7d",
+ "tree": "afdc5642a62f2e01",
  "files": [
   {
    "path": "VideoTranslator.exe",
-   "size": 18344860,
-   "sha256": "a6d6490a208a44975aede04815588647b01bfe2a6c9590ceb00e3d01a586eaad"
+   "size": 18361036,
+   "sha256": "f150f72f020c614fe4cd2ba17c8ea9a62a594dd47d06031e816940d3fbee4f40"
   },
   {
    "path": "_internal/app/core/guard.cp310-win_amd64.pyd",
    "size": 113664,
-   "sha256": "7dba436c37345587204d9a14e2d881e29e3aaabf5b6fab4eaf28b6820bc2b749"
+   "sha256": "2513b12e48f4136bd290dc17475d21c224dbd925fa0af74cceecffbaf34acd0a"
   },
   {
    "path": "_internal/app/core/license.cp310-win_amd64.pyd",
    "size": 151040,
-   "sha256": "bf9cdd76241c6463e4a657451519612c8326bae943e383222865545966306f83"
+   "sha256": "a9d2de8ca456feae67b87882a8d600d614be634ec6a6195e912dd24a7419b866"
   },
   {
    "path": "_internal/app/core/updater.cp310-win_amd64.pyd",
    "size": 231936,
-   "sha256": "e5ab1052a33b106ae3076c8bcf6fe2f9ad327b22f060bd3c136f46a048309289"
+   "sha256": "0bb10766c95ad6f74c0ac1f837bcdc30492bf33ba75b56232b0ed1dd5d9104b0"
+  },
+  {
+   "path": "_internal/app/resources/web/index.html",
+   "size": 32966,
+   "sha256": "a6ad1a62689827b055ae11e3e297b0082fcb51204dae46b6a201f5f588cdffb3"
   },
   {
    "path": "_internal/base_library.zip",
    "size": 880569,
-   "sha256": "516a7b2c868cb0a0a5bf8c2a43b5c633bf7097c4b64d2dfd034dc222c5dee160"
-  },
-  {
-   "path": "_internal/click-8.5.1.dist-info/RECORD",
-   "size": 4829,
-   "sha256": "cbf7b339cdbc3ca7e2b503c756cd77c95a8b201e5db12757f5f202315638d5b6"
-  },
-  {
-   "path": "_internal/cryptography-51.0.1.dist-info/RECORD",
-   "size": 28592,
-   "sha256": "6e7f961bdf6a569ce4ee26b52393ae37bd1c65f4b870568ebd44ebf5ea490bd5"
-  },
-  {
-   "path": "_internal/httpcore2-2.14.0.dist-info/RECORD",
-   "size": 9021,
-   "sha256": "005b76e6b44aac5afd20c106d032c746a9cb4639b29f53ce8e371674efdbc3d3"
-  },
-  {
-   "path": "_internal/httpx2-2.14.0.dist-info/RECORD",
-   "size": 8594,
-   "sha256": "e1b7f4dcc76bcc103c686d60e78a0488fa846c4b0c85a00750ba417f04fc41b3"
-  },
-  {
-   "path": "_internal/markupsafe-3.0.4.dist-info/RECORD",
-   "size": 1374,
-   "sha256": "7038c3b2720fa7f835284cdafbdcf95d86a347a6a5bf02f98dff9f0e0d6fcf6e"
-  },
-  {
-   "path": "_internal/opentelemetry_api-1.46.1.dist-info/RECORD",
-   "size": 11351,
-   "sha256": "8761ab62aaeef182c895a8a060e9080cf95a54c27902617b6c1d91a965d053a7"
-  },
-  {
-   "path": "_internal/pydantic-2.14.4.dist-info/RECORD",
-   "size": 29902,
-   "sha256": "45c80b76706a8f740f8c5e9c9eb8a800b456b170d8c638fa720a11b5cd8ab813"
-  },
-  {
-   "path": "_internal/pyreadline3-3.5.6.dist-info/RECORD",
-   "size": 14034,
-   "sha256": "662b34aebed5f0d557b6cad586a6b6fc33df130090f4492e344d4a6a7e101216"
-  },
-  {
-   "path": "_internal/tqdm-4.70.1.dist-info/RECORD",
-   "size": 8736,
-   "sha256": "020d0df15dcb16b827cdb6b063ed49e52b3d8ff63b8341bedaf6beb1fd5f2986"
+   "sha256": "e2c5ec73ff0b1081c5e4b7120760de20f48e629ca7140488682d2e83bf400e36"
   }
  ],
- "sig": "//p24uigUzYZQwg2B775cd1F965VtqfWoszt07z21J167vTeKfZ4bsZ+zGR7tpv8g+P2+ImcWM8+53bD3jJ1Ag=="
+ "sig": "+KJApWXN2h1F0siUsqoXE+uTf38oqN4BAG+HLYZW4btAjnJ1hMqsRhYHu4a2ryv9RidGfJN9uDyP+3idrCnfCA=="
 }
