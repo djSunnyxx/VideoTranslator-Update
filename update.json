@@ -1,55 +1,55 @@
 {
  "schema": 1,
  "app": "VideoTranslator",
- "version": "1.0.31",
- "published": "2026-12-23 23:38",
- "notes": "界面重做：源视频预览窗口改为按窗口大小等比铺满（不再缩成一小块、左右不再是黑板），进度条合并成一条（可点可拖，同时显示已选区间与当前位置），播放控制改成圆角胶囊按钮；新增：把视频/音频直接拖进窗口就能加载；「合并字幕到视频」改名并改成勾选框「烧录字幕到视频」，默认勾上；「手动烧字幕」改名「手动烧录字幕」；设置里「音量自动均衡」精简为「音量均衡」，默认开启。",
+ "version": "1.0.32",
+ "published": "2026-12-25 02:05",
+ "notes": "云端翻译选服务商自动填接口地址（豆包=火山方舟，可手改）；本地模型和全部运行依赖改为装在软件目录，不再写C盘；授权加固：安装包签名校验+运行中定时复查",
  "patch": {
-  "url": "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.31.zip",
+  "url": "https://cdn.jsdelivr.net/gh/djSunnyxx/VideoTranslator-Update@main/patch_1.0.32.zip",
   "mirrors": [
-   "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.31.zip",
-   "https://gh-proxy.com/https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.31.zip"
+   "https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.32.zip",
+   "https://gh-proxy.com/https://raw.githubusercontent.com/djSunnyxx/VideoTranslator-Update/main/patch_1.0.32.zip"
   ],
-  "size": 18346940,
-  "sha256": "ba605cf41a8cbcb3a1ef39c710d465a30c079cc47ea32a6d9705fc32388a49f5"
+  "size": 18353448,
+  "sha256": "fcd7aa2284eabd825f74ac2fd818f2fd12c87463851d1f0b36ff93e1ea69061b"
  },
  "full": {
   "url": "",
-  "size": 612145992
+  "size": 612176501
  },
  "removed": [],
- "tree": "b07fdf2e83143f69",
+ "tree": "d74dfb80629ebf92",
  "files": [
   {
    "path": "VideoTranslator.exe",
-   "size": 18362888,
-   "sha256": "40bc17db4c89b7c6eee996dd4ea723e5bbb4368ad0f74b3783068997819167ac"
+   "size": 18365622,
+   "sha256": "045b980fc1a14cb5f8f026af17b0b58863793a5bfa3b97c708c773c93a9ea02f"
   },
   {
    "path": "_internal/app/core/guard.cp310-win_amd64.pyd",
-   "size": 113664,
-   "sha256": "a4ca27bf61ca1491e9f8e09fb9ad2f003e2f0098144d0bf82dba92860c5b70a2"
+   "size": 140800,
+   "sha256": "24be2b557ea9d8303d5a0d10e09a2f83413739d927b989f2b13fd2fc806a1078"
   },
   {
    "path": "_internal/app/core/license.cp310-win_amd64.pyd",
    "size": 151040,
-   "sha256": "f7b7e5ed4da95583e0f8a12d76a1bbc552880aab723077e0a325d3906bbadc06"
+   "sha256": "d7075d2636da4d0a0f16421a3fdfffc07b06eb25000a475ac2938dccbd70029c"
   },
   {
    "path": "_internal/app/core/updater.cp310-win_amd64.pyd",
    "size": 231936,
-   "sha256": "7c39b0d0671fc1f704045cb4174a417f27ed625dc7e2592144468c56e51cc946"
-  },
-  {
-   "path": "_internal/app/resources/web/index.html",
-   "size": 32972,
-   "sha256": "545a6640ce60eb6d3e9103f26e56633b7226792e17d867fec0b500223c229af0"
+   "sha256": "423c445c1ce6078087973de7a4ffa16f5f0db1e35885703aeffc170d6457f738"
   },
   {
    "path": "_internal/base_library.zip",
    "size": 880569,
-   "sha256": "51ae75296ab823074a35fdad3b1360982d4d739150a95ea64fc4b3adb3c13de0"
+   "sha256": "a521d51bbfdc2b668a737b181cf6dd06250d9ef7bfa9c80c843f81ca32c5ab9f"
+  },
+  {
+   "path": "_internal/seal.json",
+   "size": 639,
+   "sha256": "e487c8fe4cd45108f047c720902e6197a2d4de71ffb2345f8eb4a263603b869f"
   }
  ],
- "sig": "hoE4vmILdJ/nxip95Sy7sp4+FD1fe8JWqsZ0T3VeLOX1HYVrWsJMF9+S53qWXop2AH9eSYFnLkhSPadwR2yMAQ=="
+ "sig": "GKBGCniEVo2DNgC+hmm39o1KlZ3emnt/pl8ptLEZ1X4ZyiOPRC2/8pn3u2iBmwJsgirj/wpkaOS+jPFfycD3DA=="
 }
